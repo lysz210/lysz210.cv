@@ -3,7 +3,7 @@ import { createModuleFederationConfig } from '@module-federation/rsbuild-plugin'
 export default createModuleFederationConfig({
   name: 'lysz210_cv',
   exposes: {
-    './Button': './src/.local/stories/Button.vue',
+    './DownloadPdfBtn': './src/components/DownloadPdfBtn.vue',
   },
   dts: {
     generateTypes: {
@@ -13,5 +13,6 @@ export default createModuleFederationConfig({
   },
   shared: {
     vue: { singleton: true },
+    'vue-i18n': { singleton: true }
   },
 });

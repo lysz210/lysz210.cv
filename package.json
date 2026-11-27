@@ -9,8 +9,8 @@
     "format": "prettier --write .",
     "lint": "rslint",
     "preview": "rsbuild preview",
-    "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "storybook": "STORYBOOK=true storybook dev -p 6006",
+    "build-storybook": "STORYBOOK=true storybook build"
   },
   "dependencies": {
     "@lucide/vue": "^1.81.0",

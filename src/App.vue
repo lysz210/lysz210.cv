@@ -2,8 +2,13 @@
   <div class="content">
     <h1>Rsbuild with Vue</h1>
     <p>Start building amazing things with Rsbuild.</p>
+    <DownloadPdfBtn />
   </div>
 </template>
+
+<script setup lang="ts">
+import DownloadPdfBtn from './components/DownloadPdfBtn.vue';
+</script>
 
 <style scoped>
 .content {

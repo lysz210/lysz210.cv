@@ -7,7 +7,7 @@
 </template>
 
 <script setup lang="ts">
-import DownloadPdfBtn from './components/DownloadPdfBtn.vue';
+import DownloadPdfBtn from './components/DownloadPdfBtn/index.vue';
 </script>
 
 <style scoped>

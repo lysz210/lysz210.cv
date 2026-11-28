@@ -16,8 +16,8 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 import { Download } from '@lucide/vue'
-import Button from './ui/button/Button.vue'
-import { messages } from './DownloadPdfBtn.i18n'
+import Button from '../ui/button/Button.vue'
+import { messages } from './i18n'
 
 interface Props {
   showLabel?: boolean

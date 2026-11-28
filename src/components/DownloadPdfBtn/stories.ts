@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/vue3'
 import { expect, fn, userEvent } from 'storybook/test'
-import { i18n } from '../i18n'
-import DownloadPdfBtn from './DownloadPdfBtn.vue'
+import { i18n } from '../../i18n.js'
+import DownloadPdfBtn from './index.vue'
 
 const meta = {
   title: 'Cv/DownloadPdfBtn',

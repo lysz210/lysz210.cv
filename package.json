@@ -8,9 +8,7 @@
     "dev": "rsbuild",
     "format": "prettier --write .",
     "lint": "rslint",
-    "preview": "rsbuild preview",
-    "storybook": "STORYBOOK=true storybook dev -p 6006",
-    "build-storybook": "STORYBOOK=true storybook build"
+    "preview": "rsbuild preview"
   },
   "dependencies": {
     "@lucide/vue": "^1.81.0",
@@ -24,19 +22,14 @@
     "vue-router": "^5.5.1"
   },
   "devDependencies": {
-    "@chromatic-com/storybook": "^5.6.0",
     "@module-federation/rsbuild-plugin": "^2.9.4",
     "@rsbuild/core": "^2.3.4",
     "@rsbuild/plugin-tailwindcss": "^2.0.3",
     "@rsbuild/plugin-vue": "^2.0.1",
     "@rslint/core": "^0.9.5",
-    "@storybook/addon-a11y": "^10.6.9",
-    "@storybook/addon-docs": "^10.6.9",
     "@types/node": "^26.6.6",
     "prettier": "^3.9.10",
     "shadcn-vue": "^2.9.0",
-    "storybook": "^10.6.9",
-    "storybook-vue3-rsbuild": "^3.6.4",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
     "vue-tsc": "^3.3.14"

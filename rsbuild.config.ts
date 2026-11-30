@@ -4,8 +4,6 @@ import { pluginTailwindcss } from '@rsbuild/plugin-tailwindcss';
 import { pluginModuleFederation } from '@module-federation/rsbuild-plugin';
 import moduleFederationConfig from './module-federation.config';
 
-const isStorybook = process.env.STORYBOOK === 'true';
-
 loadEnv()
 
 // Docs: https://rsbuild.rs/config/
@@ -19,6 +17,6 @@ export default defineConfig({
   plugins: [
     pluginVue(),
     pluginTailwindcss(),
-    !isStorybook && pluginModuleFederation(moduleFederationConfig),
-  ].filter(Boolean),
+    pluginModuleFederation(moduleFederationConfig),
+  ],
 });

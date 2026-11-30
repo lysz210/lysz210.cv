@@ -1,7 +1,7 @@
 <template>
   <Button as-child :size="showLabel ? 'default' : 'icon'">
     <a
-      :href="`https://lysz210.github.io/profile/i18n/${locale}/cv.pdf`"
+      :href="cvUrl"
       target="_blank"
       rel="noopener noreferrer"
       :title="t('title')"
@@ -18,6 +18,9 @@ import { useI18n } from 'vue-i18n'
 import { Download } from '@lucide/vue'
 import Button from '../ui/button/Button.vue'
 import { messages } from './i18n'
+import { messages as personalData } from 'profile/me/personal_data'
+import resolvePublicPath from 'profile/resolvePublicPath'
+import { computed } from 'vue'
 
 interface Props {
   showLabel?: boolean
@@ -27,8 +30,19 @@ withDefaults(defineProps<Props>(), {
   showLabel: true,
 })
 
-const { t, locale } = useI18n({
-  useScope: 'local',
+const { t } = useI18n({
+  useScope: 'isolated',
   messages,
 })
+
+const { t: tpi } = useI18n({
+  useScope: 'isolated',
+  messages: personalData
+})
+
+const cvUrl = computed(() => {
+  const url = new URL(resolvePublicPath(tpi('cvFilename')))
+  return url.toString()
+})
+
 </script>

@@ -42,3 +42,7 @@ dist/
 
 *storybook.log
 storybook-static
+
+# Module Federation generated types
+@mf-types
+.mf

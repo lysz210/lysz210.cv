@@ -4,8 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "vue-tsc && rsbuild build",
     "dev": "rsbuild",
+    "mf:build": "vue-tsc && rsbuild build --config rsbuild.mf.config.ts",
+    "mf:dev": "rsbuild --config rsbuild.mf.config.ts",
     "format": "prettier --write .",
     "lint": "rslint",
     "preview": "rsbuild preview"

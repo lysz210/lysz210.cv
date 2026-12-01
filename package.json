@@ -30,6 +30,7 @@
     "@rslint/core": "^0.9.5",
     "@types/node": "^26.6.6",
     "prettier": "^3.9.10",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "shadcn-vue": "^2.9.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",

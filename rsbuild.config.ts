@@ -4,7 +4,7 @@ import { pluginTailwindcss } from '@rsbuild/plugin-tailwindcss';
 import { pluginModuleFederation } from '@module-federation/rsbuild-plugin';
 import moduleFederationConfig from './module-federation.config';
 
-const { parsed } = loadEnv()
+const { parsed } = loadEnv();
 
 // Docs: https://rsbuild.rs/config/
 export default defineConfig({

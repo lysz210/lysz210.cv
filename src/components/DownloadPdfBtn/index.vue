@@ -14,35 +14,34 @@
 </template>
 
 <script setup lang="ts">
-import { useI18n } from 'vue-i18n'
-import { Download } from '@lucide/vue'
-import Button from '../ui/button/Button.vue'
-import { messages } from './i18n'
-import { messages as personalData } from 'profile/me/personal_data'
-import resolvePublicPath from 'profile/resolvePublicPath'
-import { computed } from 'vue'
+import { useI18n } from 'vue-i18n';
+import { Download } from '@lucide/vue';
+import Button from '../ui/button/Button.vue';
+import { messages } from './i18n';
+import { messages as personalData } from 'profile/me/personal_data';
+import resolvePublicPath from 'profile/resolvePublicPath';
+import { computed } from 'vue';
 
 interface Props {
-  showLabel?: boolean
+  showLabel?: boolean;
 }
 
 withDefaults(defineProps<Props>(), {
   showLabel: true,
-})
+});
 
 const { t } = useI18n({
   useScope: 'isolated',
   messages,
-})
+});
 
 const { t: tpi } = useI18n({
   useScope: 'isolated',
-  messages: personalData
-})
+  messages: personalData,
+});
 
 const cvUrl = computed(() => {
-  const url = new URL(resolvePublicPath(tpi('cvFilename')))
-  return url.toString()
-})
-
+  const url = new URL(resolvePublicPath(tpi('cvFilename')));
+  return url.toString();
+});
 </script>

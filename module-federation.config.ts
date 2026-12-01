@@ -8,6 +8,7 @@ export default createModuleFederationConfig({
   },
   exposes: {
     './DownloadPdfBtn': './src/components/DownloadPdfBtn/index.vue',
+    './Cv': './src/Cv.vue',
   },
   dts: {
     generateTypes: {

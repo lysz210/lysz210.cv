@@ -1,15 +1,18 @@
 <template>
-<div class="cv-content">
+  <div class="cv-content">
     <div>{{ t('name') }} {{ t('surname') }}</div>
-</div>
+
+    <WorkExperience />
+  </div>
 </template>
 <script setup lang="ts">
-import { useI18n } from 'vue-i18n'
+import { WorkExperience } from './components/work';
+import { useI18n } from 'vue-i18n';
 
-import { messages } from 'profile/me/personal_data'
+import { messages } from 'profile/me/personal_data';
 
 const { t } = useI18n({
   useScope: 'isolated',
   messages,
-})
+});
 </script>

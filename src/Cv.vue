@@ -3,10 +3,13 @@
     <div>{{ t('name') }} {{ t('surname') }}</div>
 
     <WorkExperience />
+    <Education />
+    <Languages />
   </div>
 </template>
 <script setup lang="ts">
 import { WorkExperience } from './components/work';
+import { Education, Languages } from './components/education';
 import { useI18n } from 'vue-i18n';
 
 import { messages } from 'profile/me/personal_data';

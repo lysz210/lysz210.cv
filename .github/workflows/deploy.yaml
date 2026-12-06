@@ -34,7 +34,7 @@ jobs:
           MF_PROFILE_REMOTE_URL: ${{ vars.WEBSITE_BASE_URL }}${{ vars.MF_REMOTES_PATH_PREFIX }}/profile
         run: |
           pnpm run lint
-          pnpm run build
+          pnpm run mf:build
 
       - name: Upload Build Artifact
         uses: actions/upload-artifact@v7

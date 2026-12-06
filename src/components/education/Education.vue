@@ -1,12 +1,12 @@
 <template>
-<div>Education</div>
-<Card v-for="(education, i) in tm('education')" :key="i">
+  <div>Education</div>
+  <Card v-for="(education, i) in tm('education')" :key="i">
     <CardHeader>
-        <CardTitle><MaybeLink :link="education.corso" /></CardTitle>
-        <CardDescription>{{ education.periodo }}</CardDescription>
+      <CardTitle><MaybeLink :link="education.corso" /></CardTitle>
+      <CardDescription>{{ education.periodo }}</CardDescription>
     </CardHeader>
     <CardContent><MaybeLink :link="education.istituto" /></CardContent>
-</Card>
+  </Card>
 </template>
 
 <script setup lang="ts">
@@ -16,14 +16,13 @@ import {
   CardDescription,
   CardHeader,
   CardTitle,
-} from '@/components/ui/card'
+} from '@/components/ui/card';
 import { useI18n } from 'vue-i18n';
-import { messages as ed } from 'profile/me/education'
+import { messages as ed } from 'profile/me/education';
 import MaybeLink from '../MaybeLink.vue';
 
 const { tm } = useI18n({
-    useScope: 'isolated',
-    messages: ed
-})
-
+  useScope: 'isolated',
+  messages: ed,
+});
 </script>

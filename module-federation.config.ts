@@ -1,10 +1,10 @@
-import { createModuleFederationConfig } from '@module-federation/rsbuild-plugin';
+import { createModuleFederationConfig, ModuleFederationOptions } from '@module-federation/rsbuild-plugin';
 
-const { PUBLIC_PROFILE_REMOTE_URL } = import.meta.env;
-export default createModuleFederationConfig({
+export default function createCvMfConfig({profileManifestUrl}: {profileManifestUrl: string}): ModuleFederationOptions {
+  return createModuleFederationConfig({
   name: 'lysz210_cv',
   remotes: {
-    profile: `lysz210_profile@${PUBLIC_PROFILE_REMOTE_URL}/mf-manifest.json`,
+    profile: `lysz210_profile@${profileManifestUrl}`,
   },
   exposes: {
     './DownloadPdfBtn': './src/components/DownloadPdfBtn/index.vue',
@@ -21,3 +21,4 @@ export default createModuleFederationConfig({
     'vue-i18n': { singleton: true },
   },
 });
+}

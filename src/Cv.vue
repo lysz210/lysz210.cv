@@ -9,6 +9,7 @@
   </div>
 </template>
 <script setup lang="ts">
+import './styles/remote.css';
 import { WorkExperience } from './components/work';
 import { Education, Languages } from './components/education';
 import { ItSkills } from './components/skills';

@@ -28,9 +28,12 @@ export default function createCvMfConfig({
         typesOnBuild: true,
       },
     },
-    shared: {
-      vue: { singleton: true },
-      'vue-i18n': { singleton: true },
-    },
+    shared: [
+      'cn',
+      {
+        vue: { singleton: true },
+        'vue-i18n': { singleton: true },
+      },
+    ],
   });
 }

@@ -1,6 +1,6 @@
 <template>
-  <div>
-    Work Exper
+  <section class="mt-6 grid grid-cols-1 gap-4">
+    <h2 class="text-lg font-semibold">{{ t('title') }}</h2>
     <Card v-for="work in experiences" :key="work.from" :work="work">
       <CardHeader>
         <CardTitle>{{ work.ruolo }}</CardTitle>
@@ -19,7 +19,7 @@
         <p>{{ work.periodo }}</p>
       </CardFooter>
     </Card>
-  </div>
+  </section>
 </template>
 
 <script setup lang="ts">
@@ -38,6 +38,18 @@ import {
 } from 'profile/me/work_experience';
 import { computed } from 'vue';
 import MaybeLink from '../MaybeLink.vue';
+
+const { t } = useI18n({
+  useScope: 'isolated',
+  messages: {
+    en: {
+      title: 'Work experience',
+    },
+    it: {
+      title: 'Esperienze professionali',
+    },
+  },
+});
 
 const { tm } = useI18n({
   useScope: 'isolated',

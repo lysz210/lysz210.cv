@@ -1,6 +1,6 @@
 <template>
   <div class="cv-content">
-    <div>{{ t('name') }} {{ t('surname') }}</div>
+    <h1 class="text-xl font-bold">{{ t('name') }} {{ t('surname') }}</h1>
 
     <WorkExperience />
     <Education />

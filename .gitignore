@@ -22,3 +22,27 @@ logs
 .env
 .env.*
 !.env.example
+
+# Local
+.DS_Store
+*.local
+*.log*
+
+# Dist
+node_modules
+dist/
+
+# Profile
+.rspack-profile-*/
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+*storybook.log
+storybook-static
+
+# Module Federation generated types
+@mf-types
+.mf
